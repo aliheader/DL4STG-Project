@@ -1,0 +1,2 @@
+dataset,comparison,n_anchors,n_boot,MAE_diff,ci_low,ci_high,frac_boot_diff_gt0
+metrla,chronos2_uni - chronos2_multi,2,1000,0.33164583132104974,0.21535953040261857,0.4479321322394807,1.0

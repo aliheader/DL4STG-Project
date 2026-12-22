@@ -1,0 +1,8 @@
+test,max_abs_diff_vs_cache,max_abs_diff_vs_fresh,tol,result
+"soft, λ=0 == chronos2_multi",5.340576171875e-05,0.0,0.0001,PASS
+"hard, W=ones == chronos2_multi",5.340576171875e-05,0.0,0.0001,PASS
+"hard, W=identity == chronos2_uni",0.0001068115234375,0.0,0.001,PASS
+"soft, λ=2, dist graph differs from chronos2_multi",5.2178955078125,5.217914581298828,0.0001,PASS
+after __exit__ == chronos2_multi,5.340576171875e-05,0.0,0.0001,PASS
+per-window graphs in one call == each window alone,,2.288818359375e-05,0.0001,PASS
+per-window graphs over 3 mini-batches == one mini-batch,,2.288818359375e-05,0.0001,PASS

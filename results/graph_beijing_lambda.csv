@@ -1,0 +1,26 @@
+dataset,graph,mode,seed,lam,n_val_anchors,val_MAE,selected
+beijing,none (all-to-all),,,0.0,291,43.823542183426795,
+beijing,dist,soft,,0.5,291,43.926011308544176,True
+beijing,dist,soft,,1.0,291,44.014672168651124,False
+beijing,dist,soft,,2.0,291,44.16741387822365,False
+beijing,dist,soft,,4.0,291,44.362948496904124,False
+beijing,wind,soft,,0.5,291,43.92163657997477,True
+beijing,wind,soft,,1.0,291,44.03200027301601,False
+beijing,wind,soft,,2.0,291,44.25503436062846,False
+beijing,wind,soft,,4.0,291,44.52014185527862,False
+beijing,random,soft,0.0,0.5,291,43.91082031312979,True
+beijing,random,soft,0.0,1.0,291,43.997812504658256,False
+beijing,random,soft,0.0,2.0,291,44.15703699928643,False
+beijing,random,soft,0.0,4.0,291,44.36266013249591,False
+beijing,random,soft,1.0,0.5,291,43.891957520027326,True
+beijing,random,soft,1.0,1.0,291,43.95958182709057,False
+beijing,random,soft,1.0,2.0,291,44.08511845726699,False
+beijing,random,soft,1.0,4.0,291,44.27103781919085,False
+beijing,random,soft,2.0,0.5,291,43.90044701521617,True
+beijing,random,soft,2.0,1.0,291,43.97917568851467,False
+beijing,random,soft,2.0,2.0,291,44.124421962930434,False
+beijing,random,soft,2.0,4.0,291,44.314978617017964,False
+beijing,pcorr,soft,,0.5,291,43.92987083857907,True
+beijing,pcorr,soft,,1.0,291,44.04166151928899,False
+beijing,pcorr,soft,,2.0,291,44.25737033152945,False
+beijing,pcorr,soft,,4.0,291,44.52290356830583,False
